@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Kỹ thuật số</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <span>Portfolio cá nhân</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#tong-ket">Tổng kết</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img src="assets/portfolio-hero.png" alt="Góc học tập kỹ thuật số với máy tính và sổ ghi chú" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p>
+          <h1>Portfolio <span>Kỹ thuật số</span></h1>
+          <p class="hero-copy">
+            Hồ sơ học tập cá nhân dùng để tổng hợp bài tập, minh chứng và phần tự đánh giá trong suốt môn học.
+          </p>
+
+          <div class="profile-strip" aria-label="Thông tin cá nhân">
+            <div>
+              <span>Họ tên</span>
+              <strong data-key="student-name"></strong>
+            </div>
+            <div>
+              <span>Lớp</span>
+              <strong data-key="student-class"></strong>
+            </div>
+            <div>
+              <span>Mã sinh viên</span>
+              <strong data-key="student-id"></strong>
+            </div>
+            <div>
+              <span>Trường</span>
+              <strong data-key="student-school"></strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gioi-thieu" class="page-section intro-section">
+        <div class="section-heading">
+          <h2>Giới Thiệu</h2>
+        </div>
+
+        <div class="intro-grid">
+          <div class="field-block wide">
+            <label>Giới thiệu bản thân</label>
+            <div class="editable-line tall" data-key="about-self"></div>
+          </div>
+          <div class="field-block">
+            <label>Ngành học / lĩnh vực quan tâm</label>
+            <div class="editable-line" data-key="major-interest"></div>
+          </div>
+          <div class="field-block">
+            <label>Sở thích</label>
+            <div class="editable-line" data-key="hobbies"></div>
+          </div>
+          <div class="field-block wide">
+            <label>Mục tiêu học tập</label>
+            <div class="editable-line tall" data-key="learning-goals"></div>
+          </div>
+          <div class="field-block wide">
+            <label>Mục tiêu của Portfolio</label>
+            <div class="editable-line tall" data-key="portfolio-goals"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="du-an" class="page-section projects-section">
+        <div class="section-heading project-index-heading">
+          <div>
+            <h2>Dự Án</h2>
+          </div>
+          <a class="button-link secondary" href="bai-tap/index.html">Xem tất cả bài</a>
+        </div>
+
+        <div class="assignment-grid">
+          <a class="project-card assignment-card" href="bai-tap/bai-1.html">
+            <div class="project-number">01</div>
+            <div class="project-body">
+              <h3>Máy tính, thiết bị ngoại vi và thao tác với tệp tin</h3>
+              <span class="project-link">Mở trang bài 1</span>
+            </div>
+          </a>
+
+          <a class="project-card assignment-card" href="bai-tap/bai-2.html">
+            <div class="project-number">02</div>
+            <div class="project-body">
+              <h3>Khai thác dữ liệu, tìm kiếm và đánh giá thông tin học thuật</h3>
+              <span class="project-link">Mở trang bài 2</span>
+            </div>
+          </a>
+
+          <a class="project-card assignment-card" href="bai-tap/bai-3.html">
+            <div class="project-number">03</div>
+            <div class="project-body">
+              <h3>Tổng quan trí tuệ nhân tạo và viết prompt hiệu quả</h3>
+              <span class="project-link">Mở trang bài 3</span>
+            </div>
+          </a>
+
+          <a class="project-card assignment-card" href="bai-tap/bai-4.html">
+            <div class="project-number">04</div>
+            <div class="project-body">
+              <h3>Giao tiếp và hợp tác trong môi trường số</h3>
+              <span class="project-link">Mở trang bài 4</span>
+            </div>
+          </a>
+
+          <a class="project-card assignment-card" href="bai-tap/bai-5.html">
+            <div class="project-number">05</div>
+            <div class="project-body">
+              <h3>Sáng tạo nội dung số với sự hỗ trợ của AI</h3>
+              <span class="project-link">Mở trang bài 5</span>
+            </div>
+          </a>
+
+          <a class="project-card assignment-card" href="bai-tap/bai-6.html">
+            <div class="project-number">06</div>
+            <div class="project-body">
+              <h3>An toàn và liêm chính học thuật trong môi trường số</h3>
+              <span class="project-link">Mở trang bài 6</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="tong-ket" class="page-section summary-section">
+        <div class="section-heading">
+          <h2>Tổng Kết</h2>
+        </div>
+
+        <div class="summary-grid">
+          <div class="field-block">
+            <label>Trải nghiệm cá nhân</label>
+            <div class="editable-line tall" data-key="reflection-experience"></div>
+          </div>
+          <div class="field-block">
+            <label>Kỹ năng đã phát triển</label>
+            <div class="editable-line tall" data-key="reflection-skills"></div>
+          </div>
+          <div class="field-block">
+            <label>Điểm tâm đắc và thách thức</label>
+            <div class="editable-line tall" data-key="reflection-challenges"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
